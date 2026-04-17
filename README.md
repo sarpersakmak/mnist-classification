@@ -43,4 +43,4 @@ To run this project, you need Python 3.8+ and the following libraries:
 Based on the execution, the **MLP (ReLU)** model achieved the highest performance (~93.8% accuracy), significantly outperforming the Decision Trees. The unconstrained Decision Tree showed clear signs of **overfitting** with 100% training accuracy but lower validation results.
 
 ---
-[cite_start]*Developed as part of the Introduction to Machine Learning course (CMPE 442)[cite: 1].*
+
